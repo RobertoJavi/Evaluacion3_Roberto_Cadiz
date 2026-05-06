@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Herramientas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>📊 Mis Herramientas</h1>
+        <p>Selecciona una opción para comenzar</p>
+    </header>
+    
+    <main class="container">
+        <div class="card">
+            <h3>📝 Notas</h3>
+            <p>Calcula tu promedio final y estado de asistencia rápidamente.</p>
+            <a href="/ejercicio1" class="btn-link">Abrir Calculadora</a>
+        </div>
+        
+        <div class="card">
+            <h3>📏 Nombres</h3>
+            <p>Descubre cuál de los nombres ingresados es el más extenso.</p>
+            <a href="/ejercicio2" class="btn-link">Abrir Comparador</a>
+        </div>
+    </main>
+</body>
+</html>

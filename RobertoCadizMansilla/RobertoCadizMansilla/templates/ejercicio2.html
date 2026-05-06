@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Comparador de Nombres</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <div class="card">
+            <h1>Comparador de Nombres</h1>
+            
+            <form method="POST">
+                <input type="text" name="nombre1" placeholder="Primer Nombre" required>
+                <input type="text" name="nombre2" placeholder="Segundo Nombre" required>
+                <input type="text" name="nombre3" placeholder="Tercer Nombre" required>
+                
+                <button type="submit" class="btn-submit">Comparar Nombres</button>
+            </form>
+            
+            {% if resultado %}
+                <div class="resultado">
+                    <p>El nombre más largo es: <strong>{{ resultado.nombre }}</strong></p>
+                    <p>Tiene <strong>{{ resultado.largo }}</strong> letras.</p>
+                </div>
+            {% endif %}
+            
+            <a href="/" class="volver">← Volver al inicio</a>
+        </div>
+    </main>
+</body>
+</html>
